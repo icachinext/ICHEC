@@ -81,6 +81,36 @@
       role_zh: 韩国汉阳大学 ERICA 校区教授
       role_en: Professor, Hanyang University ERICA, South Korea
       image_source: https://www.ichec2026.com/images/keynotes/kibum-kim.jpg
+- title: Paper Chair
+  title_zh: 论文主席
+  members:
+    - name: Qi Wang
+      name_zh: 王琦
+      url: https://tjdi.tongji.edu.cn/TeacherDetail.do?id=4783&lang=cn
+      image: qi-wang.png
+      image_position: center 22%
+      role_zh: 同济大学
+      role_en: Tongji University, China
+      image_source: https://tjdi.tongji.edu.cn/uploadfile/201905/27/1234366865.png
+    - name: Jie Cai
+      name_zh: 蔡杰
+      url: https://jc926.github.io/Jie_Cai/
+      image: jie-cai.jpg
+      image_position: center 28%
+      role_zh: 南开大学
+      role_en: Nankai University, China
+      image_source: https://jc926.github.io/Jie_Cai/image/Jie%20Cai.png
+- title: Short Paper Chair
+  title_zh: 短论文主席
+  members:
+    - name: Shiwei Cheng
+      name_zh: 程时伟
+      url: https://homepage.zjut.edu.cn/csw/
+      image: shiwei-cheng.jpg
+      image_position: center 36%
+      role_zh: 浙江工业大学
+      role_en: Zhejiang University of Technology, China
+      image_source: https://homepage.zjut.edu.cn/_upload/article/images/3f/95/91d556b84d239ea702e3b58e14bf/0215e59c-015c-4868-8513-2fa7ef9e1587.jpg
 - title: Publication Chair
   title_zh: 出版主席
   members:
